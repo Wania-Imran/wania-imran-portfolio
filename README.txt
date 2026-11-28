@@ -1,0 +1,1 @@
+WANIA IMRAN PORTFOLIO\n\nKeep index.html, style.css and script.js together in this folder. Open index.html in Chrome to view the site. The resume section offers a request-by-email link; it does not point to a missing PDF. The contact form opens the visitor's email app.\n\nTo edit content, open index.html in VS Code. To change appearance, edit style.css.\n
